@@ -27180,7 +27180,7 @@ $S:2}
 A.ar5.prototype={
 $1(a){var s=A.cQ().b
 s=s==null?null:s.canvasKitBaseUrl
-return(s==null?"canvaskit/":s)+a},
+return(s==null?"https://www.gstatic.com/flutter-canvaskit/cf636b1dfb818dd6a3ff16e390e93b1a036969c8/":s)+a},
 $S:125}
 A.Ii.prototype={
 VV(){var s=this.abd(),r=$.b8.bt().ImageFilter.MakeColorFilter(s,null)
