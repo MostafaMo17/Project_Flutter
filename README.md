@@ -20,7 +20,7 @@
 
 ## العرض التجريبي | Live demo
 
-[افتح النسخة التجريبية على Vercel](https://flutter-dun-six.vercel.app)
+[افتح النسخة التجريبية](https://mostafamo17.github.io/Project_Flutter/)
 
 ## بنية المجلدات | Project structure
 
